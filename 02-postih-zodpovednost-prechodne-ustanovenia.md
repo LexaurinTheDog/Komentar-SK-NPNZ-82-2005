@@ -42,6 +42,11 @@ Pre konania o pokute za nelegálnu prácu začaté pred 1. januárom 2023 úradm
 
 Príklad: Osoba poberajúca dávky pracuje dva týždne na základe ústnej dohody pre stavebnú firmu bez pracovnej zmluvy. Inšpektorát práce jej môže za priestupok uložiť pokutu do 331 eur; stavebnej firme hrozí za nelegálne zamestnávanie postih podľa osobitného predpisu (§ 6).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Asan/4/2020](https://obcan.justice.sk/content/public/item/c0daa15f-fe7f-4819-9e4a-41febff766c5) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Asan-4-2020.md)
+  > „Kasačnému súdu preto neostávalo nič iné, len zopakovať, že pokiaľ ide o spáchanie priestupku, toho sa môže v zmysle § 7 ods. 1 zákona č.82/2005 Z.z. dopustiť len ten kto nelegálnu právu vykonáva s tým, že na konanie o priestupkoch sa v súlade s § 7 ods. 4 zákona č.82/2005 Z.z. vzťahuje osobitný predpis, ktorým je zákon č. 372/1990 Zb.. Voči sťažovateľovi ako zamestnávateľovi však nebola vyvodená takáto tzv. priestupková zodpovednosť, ale išlo o vyvodenie deliktuálnej zodpovednosti za správny delikt - porušenie zákazu nelegálneho zamestnávania, na ktoré konanie sa zákon č. 372/1990 Zb. nevzťahuje.“
+
 ### § 7a — Dodatočné platby
 
 **Znenie predpisu:**
@@ -146,6 +151,18 @@ Odsek 8 ustanovuje pokutu od 2 000 eur do 200 000 eur; ak ide o dve a viac fyzic
 
 Príklad: Výrobný podnik využíva na základe zmluvy agentúru dočasného zamestnávania, ktorá k nemu prideľuje päť pracovníkov. Pri kontrole sa zistí, že dvaja z nich nemajú s agentúrou založený pracovnoprávny vzťah. Ide o vnútroštátnu dodávku práce, takže podnik porušil zákaz podľa odseku 5 bez ohľadu na to, či o tom vedel; keďže ide o dve fyzické osoby súčasne, pokuta bude najmenej 5 000 eur.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/26/2023](https://obcan.justice.sk/content/public/item/9d3578d7-1227-4048-a0ad-bad3a0a923e1) — 26. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-26-2023.md)
+  > „Kasačný súd sa inak stotožnil s názorom žalovaného a správneho súdu, že v samotnom konaní o inom správnom delikte podľa § 7b ods. 5 zákona č. 82/2005 Z. z. nie je možnosť liberácie.“
+  >
+  > „Kasačný súd teda ako dôvodnú uznal sťažnostnú námietku, že v konaní o inom správnom delikte žalobcu sa posudzuje otázka nelegálneho zamestnávania (ako súčasť posúdenia jeho viny) ako predbežná otázka a žalovaný na účely tohto správneho konania nie je viazaný právoplatným rozhodnutím o nelegálnom zamestnávaní jeho poskytovateľa služby.“
+- *NSS SR* [6Ssk/59/2024](https://obcan.justice.sk/content/public/item/fc086a48-fc3e-45fc-8c0b-49d7502a57ac) — 29. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-59-2024.md)
+  > „V tu prejednávanej veci žalobca nebol postihnutý za nelegálne zamestnávanie … ale za to, že žalobca porušil zákaz prijať prácu alebo službu, ktorú mu na základe zmluvy dodala alebo poskytla právnická osoba alebo fyzická osoba (poskytovateľ služby) prostredníctvom fyzickej osoby, ktorú nelegálne zamestnávala a za predpokladu, že išlo o cezhraničné poskytovanie služby alebo o vnútroštátnu dodávku práce alebo cezhraničnú dodávku práce“
+  >
+  > „Z takto vymedzenej skutkovej podstaty správneho deliktu a najmä z jej objektívnej stránky je zrejmé, že jedným z obligatórnych znakov je, že poskytovateľ služby … bola osobitne (rozumej vo svojom vlastnom správnom konaní) postihnutá za porušenie povinností na úseku nelegálneho zamestnávania.“
+  *Poznámka:* Porovnaj rozsudok NSS SR 7Ssk/26/2023 z 26. 6. 2024, podľa ktorého správny orgán v konaní o inom správnom delikte podľa § 7b ods. 5 nie je viazaný rozhodnutím o nelegálnom zamestnávaní poskytovateľa služby a posúdi túto otázku sám ako predbežnú.
+
 ### § 7c — Informačná povinnosť
 
 **Znenie predpisu:**
@@ -183,6 +200,17 @@ Mechanizmus má tieto prvky. Rozsah: ustanovenie sa týka len dvoch účelov —
 Praktickým významom ustanovenia je, že subjekt nemusí niesť dlhodobé reputačné a súťažné následky (zápis v zozname, vylúčenie z verejného obstarávania alebo z čerpania verejných prostriedkov) za porušenie, ktoré by podľa novej úpravy vôbec nebolo porušením.
 
 Príklad: Spoločnosť bola v roku 2017 postihnutá za to, že zamestnanca prihlásila do registra s trojdňovým oneskorením, pričom kontrola začala až po prihlásení. Ak podá písomnú žiadosť Národnému inšpektorátu práce, po 15 dňoch od jej doručenia sa toto porušenie na účely zoznamu a preukazovania podmienok vo verejnom obstarávaní nepovažuje za porušenie zákazu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Asan/4/2020](https://obcan.justice.sk/content/public/item/c0daa15f-fe7f-4819-9e4a-41febff766c5) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Asan-4-2020.md)
+  > „V tejto súvislosti kasačnému súdu neuniklo pozornosti novelizované ustanovenie § 2 v spojení s ust. § 7ca zákona č. 82/2005 Z.z. o nelegálnej práci a nelegálnom zamestnávaní, ktoré podľa ust. § 2 ods. 2 bod b/ účinného od 1. januára 2018 stanovilo lehotu na prihlásenie do registra 7 dní.“
+  >
+  > „Z vládneho návrhu zákona, ktorým sa mení a dopĺňa zákon č. 82/2005 Z.z. o nelegálnej práci a nelegálnom zamestnávaní a o zmene a doplnení niektorých zákonov v znení neskorších predpisov nesporne vyplýva, že na účely skúmania nelegálnej práce a nelegálneho zamestnávania je žiaduce eliminovať určité situácie oneskoreného ohlásenia vzniku pracovnoprávneho vzťahu a štátnozamestnaneckého pomeru do príslušného registra Sociálnej poisťovne a vylúčiť prípady, keď zamestnávateľ túto povinnosť sám a bez zistenia nesplnenia tejto povinnosti kontrolnými orgánmi splnil len s minimálnym oneskorením.“
+- *NS SR* [10Asan/17/2019](https://obcan.justice.sk/content/public/item/acad814e-6875-44dc-997b-7d9fd5d87c61) — 30. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Asan-17-2019.md)
+  > „Tiež na tomto mieste kasačný súd poukazuje na nález Ústavného súdu Slovenskej republiky sp. zn. III. ÚS 120/2010 zo dňa 12. mája 2010, v zmysle ktorého každý má právo na rozhodnutie podľa relevantnej právnej normy a ak došlo k zmene právnej úpravy, všeobecný súd musí na túto skutočnosť reagovať.“
+  >
+  > „V tejto súvislosti kasačný súd konštatuje, že oproti právnemu stavu ku dňu rozhodovania prvoinštančného správneho orgánu … došlo s účinnosťou od 01.01.2018 k zmene v tom, že § 7ca zákona č. 82/2005 Z.z. v spojení s § 2 ods. 2 bod b) zákona č. 82/2005 Z.z. v prospech zamestnávateľov predĺžilo lehotu na prihlásenie zamestnanca do registra sociálneho poistenia, a teda lehotu, od ktorej sa výkon závislej činnosti bez prihlásenia do príslušného registra považuje za nelegálne zamestnávanie, na 7 dní od vzniku zákonnej povinnosti s tým, že v prípade ak kontrola začala pred uplynutím sedemdňovej lehoty, pre zabezpečenie beztrestnosti musí k prihláseniu dôjsť pred začatím tejto kontroly.“
 
 ### § 7cb — Prechodné ustanovenia k úpravám účinným od 1. januára 2023
 

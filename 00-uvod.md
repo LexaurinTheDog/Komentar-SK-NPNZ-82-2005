@@ -35,7 +35,7 @@ Spolu 23 jednotiek v 3 kapitolách.
 
 ## Metóda
 
-Doslovné znenie je prevzaté strojovo z oficiálneho zdroja (uložené HTML s kontrolným súčtom SHA-256) a citované bez skracovania; poznámky pod čiarou sú uvedené pri príslušnej jednotke. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon; pri novelizačných článkoch sa vykladá obsah vykonanej zmeny, nie aktuálne znenie novelizovaných predpisov. Príklady sú fiktívne.
+Doslovné znenie je prevzaté strojovo z oficiálneho zdroja (uložené HTML s kontrolným súčtom SHA-256) a citované bez skracovania; poznámky pod čiarou sú uvedené pri príslušnej jednotke. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon; pri novelizačných článkoch sa vykladá obsah vykonanej zmeny, nie aktuálne znenie novelizovaných predpisov. Príklady sú fiktívne.
 
 ## Licencia
 

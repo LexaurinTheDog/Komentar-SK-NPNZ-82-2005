@@ -54,6 +54,14 @@ Odsek 3 dopĺňa samostatnú skutkovú podstatu: zamestnávanie štátneho prís
 
 Príklad: Spoločnosť s ručením obmedzeným zamestná na základe pracovnej zmluvy elektrikára, ktorého zabudne prihlásiť do registra. Ak ho prihlási do siedmich dní po uplynutí zákonnej lehoty a kontrola dovtedy nezačala, nelegálne zamestnávanie podľa odseku 2 písm. b) nenastalo. Ak však inšpektorát práce začne kontrolu tretí deň dodatočnej lehoty a prihlásenie v tom čase chýba, skutková podstata je naplnená.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Vs/6/2020](https://obcan.justice.sk/content/public/item/24c0be80-d0c3-45c5-b5e9-a7bcde4907d1) — 24. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Vs-6-2020.md)
+  > „S ohľadom na vyššie uvedené veľký senát konštatuje, že rozhodnutie o uložení sankcie Sociálnou poisťovňou zamestnávateľovi podľa § 239 zákona č. 461/2003 Z.z. za porušenie § 231 ods. 1 písm. b/ zákona č. 461/2003 Z.z. bráni prejednaniu a uloženiu sankcie zamestnávateľovi inšpektorátom práce za správny delikt podľa § 19 ods. 2 písm. a/ bod 1 zákona č. 125/2006 Z.z. spočívajúcom v nelegálnom zamestnávaní podľa § 3 ods. 2 v nadväznosti na § 2 ods. 2 písm. b/ zákona č. 82/2005 Z.z. za nesplnenie povinnosti podľa § 231 ods. 1 písm. b/ zákona č. 461/2003 Z.z. pre existenciu prekážky „ne bis in idem“ obsiahnuté v článku 50 ods. 5 Ústavy Slovenskej republiky, v článku 40 ods. 5 Listiny základných práv a slobôd, ako i článku 4 protokolu č. 7 k Dohovoru.“
+  *Poznámka:* Rozhodnutie veľkého senátu vychádza zo znenia § 2 ods. 2 písm. b) účinného do 31. 12. 2017 (pred zavedením sedemdňovej lehoty).
+- *NSS SR* [6Ssk/4/2021](https://obcan.justice.sk/content/public/item/d5738a7e-b0ab-4590-ab48-b791a51229e8) — 21. 9. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-4-2021.md)
+  > „Najvyšší správny súd ďalej zdôrazňuje, že v predmetnej veci protiprávne konanie žalobcu spočívalo v tom, že v rozpore s § 2 ods. 2 písm. a/ zákona č. 82/2005 Z. z. (v spojení s § 2 ods. 1 písm. a/ bod 4 zákona č. 125/2006 Z. z.) využíval závislú prácu vyššie menovaných fyzických osoby a nemal s nimi založený pracovnoprávny vzťah a nie z dôvodu plynúceho z § 2 ods. 2 písm. b/ zákona č. 82/2005 Z. z. … t. j. že využíval závislú prácu fyzických osôb, mal s nimi založený pracovnoprávny vzťah a neprihlásil ich do registra poistencov a sporiteľov starobného dôchodkového sporenia do siedmich dní od uplynutia lehoty podľa osobitného predpisu (§ 231 ods. 1 písm. b/ zákona č. 461/2003 Z. z.) na prihlásenie do tohto registra, najneskôr však do začatia kontroly nelegálnej práce a nelegálneho zamestnávania, ak kontrola začala do siedmich dní od uplynutia lehoty podľa osobitného predpisu (zákon č. 461/2003 Z. z.) na prihlásenie do tohto registra.“
+
 ### § 2a
 
 **Znenie predpisu:**
@@ -95,6 +103,11 @@ Odsek 2 prvá veta zakazuje právnickej osobe a fyzickej osobe – podnikateľov
 Odsek 3 spája opakované porušenie zákazu nelegálneho zamestnávania s dôsledkom v živnostenskom práve: považuje sa za osobitne závažné porušenie zákona na účely zrušenia živnostenského oprávnenia podľa § 58 ods. 1 písm. c) živnostenského zákona (poznámka [8b]). Zákon nedefinuje, čo je „opakované“ porušenie; z jazykového výkladu vyplýva, že ide o najmenej druhé porušenie zákazu, pričom pri posudzovaní bude rozhodujúce, či predchádzajúce porušenie bolo zistené a postihnuté. Ustanovenie dopadá len na nelegálne zamestnávanie, nie na nelegálnu prácu.
 
 Príklad: Fyzická osoba – nepodnikateľ zamestná pri rekonštrukcii rodinného domu cudzinca z tretej krajiny, ktorý nemá platné oprávnenie na pobyt. Porušuje zákaz podľa odseku 2 druhej vety, hoci nie je podnikateľom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/141/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-141-2022.md)
+  > „V tomto duchu najvyšší správny súd len potvrdzuje záver (v podstatnom vychádzajúci z argumentácie/odôvodnenia krajského súdu, ktoré už kasačný súd neopakuje) o bezvýznamnosti žalobcom tvrdených skutočností (o tom, že sa spoliehal na ním tvrdené nesprávne poučenie zamestnancov Sociálnej poisťovne, resp. na medializované vyjadrenia člena vlády) na posudzovanie porušenia povinnosti žalobcu podľa § 3 ods. 2 zákona č. 82/2005 Z. z.“
 
 ### § 4 — Ponuka práce
 
