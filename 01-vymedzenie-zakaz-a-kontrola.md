@@ -62,6 +62,10 @@ Príklad: Spoločnosť s ručením obmedzeným zamestná na základe pracovnej z
 - *NSS SR* [6Ssk/4/2021](https://obcan.justice.sk/content/public/item/d5738a7e-b0ab-4590-ab48-b791a51229e8) — 21. 9. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-4-2021.md)
   > „Najvyšší správny súd ďalej zdôrazňuje, že v predmetnej veci protiprávne konanie žalobcu spočívalo v tom, že v rozpore s § 2 ods. 2 písm. a/ zákona č. 82/2005 Z. z. (v spojení s § 2 ods. 1 písm. a/ bod 4 zákona č. 125/2006 Z. z.) využíval závislú prácu vyššie menovaných fyzických osoby a nemal s nimi založený pracovnoprávny vzťah a nie z dôvodu plynúceho z § 2 ods. 2 písm. b/ zákona č. 82/2005 Z. z. … t. j. že využíval závislú prácu fyzických osôb, mal s nimi založený pracovnoprávny vzťah a neprihlásil ich do registra poistencov a sporiteľov starobného dôchodkového sporenia do siedmich dní od uplynutia lehoty podľa osobitného predpisu (§ 231 ods. 1 písm. b/ zákona č. 461/2003 Z. z.) na prihlásenie do tohto registra, najneskôr však do začatia kontroly nelegálnej práce a nelegálneho zamestnávania, ak kontrola začala do siedmich dní od uplynutia lehoty podľa osobitného predpisu (zákon č. 461/2003 Z. z.) na prihlásenie do tohto registra.“
 
+**Prihlásenie zamestnanca v deň začatia kontroly podľa úpravy z roku 2011.** Najvyšší súd porovnal znenie § 2 ods. 2 písm. b) účinné pri februárovej kontrole so znením účinným od 20. júla 2011. Ani podľa novšieho znenia nepovažoval prihlásenie v deň začatia kontroly za postačujúce. Rozhodujúci bol podľa súdu deň začatia kontroly. Konkrétnu hodinu jej začatia neskúmal.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
+
 ### § 2a
 
 **Znenie predpisu:**
@@ -108,6 +112,10 @@ Príklad: Fyzická osoba – nepodnikateľ zamestná pri rekonštrukcii rodinné
 
 - *NSS SR* [6Ssk/141/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-141-2022.md)
   > „V tomto duchu najvyšší správny súd len potvrdzuje záver (v podstatnom vychádzajúci z argumentácie/odôvodnenia krajského súdu, ktoré už kasačný súd neopakuje) o bezvýznamnosti žalobcom tvrdených skutočností (o tom, že sa spoliehal na ním tvrdené nesprávne poučenie zamestnancov Sociálnej poisťovne, resp. na medializované vyjadrenia člena vlády) na posudzovanie porušenia povinnosti žalobcu podľa § 3 ods. 2 zákona č. 82/2005 Z. z.“
+
+**Neskoršie splnenie oznamovacej povinnosti.** Zamestnávateľ tvrdil, že použitie prítomného času v § 2 ods. 2 vylučuje postih za skoršie porušenie zákazu podľa § 3 ods. 2. Najvyšší súd pri posúdení skutku z roku 2011 rozlíšil využívanie závislej práce od nesplnenia oznamovacej povinnosti v rozhodnom čase. Pracovná zmluva existovala, zamestnávateľ však zamestnanca prihlásil až v deň začatia inšpekcie. Súd preto námietku odmietol.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
 
 ### § 4 — Ponuka práce
 
